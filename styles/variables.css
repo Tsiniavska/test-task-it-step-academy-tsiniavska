@@ -1,0 +1,37 @@
+:root {
+  /* Colors */
+  --c-accent-blue: #4850ec;
+  --c-dark: #1d1d1f;
+  --c-purple-light: #7c60e9;
+  --c-text-secondary: #666666;
+  --c-bg-light: #f7f7f9;
+  --c-purple: #7c59f2;
+  --c-yellow: #ffdf51;
+  --c-blue-gray: #3f4b5e;
+  --c-dark-bg: #111217;
+  --c-text-main: #1d1d1d;
+  --c-lime: #bef541;
+  --c-blue-light: #5f84f6;
+  --c-white: #ffffff;
+  --c-black: #000000;
+
+  /* Fonts */
+  /* Font family */
+  --f-base: 'Mulish', sans-serif;
+  --f-accent: 'Inter', sans-serif;
+  /* Font weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Height */
+  --h-header: 80px;
+  --h-footer: 450px;
+
+  /* Border */
+  --br-base: 8px;
+  --br-bg: 72px;
+  --br-block: 36px;
+  --br-element: 16px;
+}

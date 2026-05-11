@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STEP IT Academy</title>
+    <!-- * Styles -->
+    <link rel="stylesheet" href="./styles/normalize.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/global.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header class="header">
+        <div class="wrapper header-wrapper">
+          <div class="navigation-block">
+            <!-- Logo -->
+            <a href="./index.html" class="logo">
+              <img
+                src="./assets/images/logo.png"
+                alt="логотип IT Step Academy"
+              />
+            </a>
+            <!-- Navigation -->
+            <nav class="navigation" id="js-navigation">
+              <ul class="navigation-list">
+                <!-- Dropdown item -->
+                <li class="has-dropdown">
+                  <button class="navigation-button" aria-expanded="false">
+                    Програми
+                    <svg class="icon icon-button">
+                      <use href="./assets/svg/symbol-defs.svg#arrow-down"></use>
+                    </svg>
+                  </button>
+
+                  <ul class="dropdown" hidden>
+                    <li><a href="#">Програма 1</a></li>
+                    <li><a href="#">Програма 2</a></li>
+                    <li><a href="#">Програма 3</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#gallery" class="navigation-link">Галерея</a>
+                </li>
+                <li class="has-dropdown">
+                  <button
+                    class="navigation-link navigation-link-btn"
+                    aria-expanded="false"
+                  >
+                    Наша місія
+                    <svg class="icon icon-button">
+                      <use href="./assets/svg/symbol-defs.svg#arrow-down"></use>
+                    </svg>
+                  </button>
+
+                  <ul class="dropdown" hidden>
+                    <li><a href="#">Місія 1</a></li>
+                    <li><a href="#">Місія 2</a></li>
+                    <li><a href="#">Місія 3</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" class="navigation-link">Медіа</a>
+                </li>
+                <li>
+                  <a href="#price" class="navigation-link">Зв'язатися з нами</a>
+                </li>
+              </ul>
+            </nav>
+            <!-- Burger menu -->
+            <button type="button" id="js-burger" class="header-burger">
+              <span class="header-burger-line"></span>
+              <span class="header-burger-line"></span>
+              <span class="header-burger-line"></span>
+            </button>
+          </div>
+          <div class="navigation-list-contacts">
+            <!-- Cities dropdown -->
+            <div class="has-dropdown">
+              <button
+                class="navigation-link navigation-link-btn"
+                aria-expanded="false"
+              >
+                Дніпро
+                <svg class="icon icon-button">
+                  <use href="./assets/svg/symbol-defs.svg#arrow-down"></use>
+                </svg>
+              </button>
+
+              <ul class="dropdown" hidden>
+                <li><a href="#">Місто 1</a></li>
+                <li><a href="#">Місто 2</a></li>
+                <li><a href="#">Місто 3</a></li>
+              </ul>
+            </div>
+            <!-- Langeage dropdown -->
+            <div class="has-dropdown">
+              <button
+                class="navigation-link navigation-link-btn"
+                aria-expanded="false"
+              >
+                UA
+                <svg class="icon icon-button">
+                  <use href="./assets/svg/symbol-defs.svg#arrow-down"></use>
+                </svg>
+              </button>
+
+              <ul class="dropdown" hidden>
+                <li><a href="#">Мова 1</a></li>
+                <li><a href="#">Мова 2</a></li>
+                <li><a href="#">Мова 3</a></li>
+              </ul>
+            </div>
+            <!-- Phone dropdown -->
+            <div class="has-dropdown">
+              <button class="navigation-button" aria-expanded="false">
+                +38 (056) 767 37 67
+                <svg class="icon icon-button">
+                  <use href="./assets/svg/symbol-defs.svg#arrow-down"></use>
+                </svg>
+              </button>
+
+              <ul class="dropdown" hidden>
+                <li><a href="tel:+380445372260">+38 (044) 537-22-60</a></li>
+                <li><a href="tel:+380445372260">+38 (044) 537-22-60</a></li>
+                <li><a href="tel:+380737978820">+38 (073) 797-88-20</a></li>
+                <li><a href="tel:+380737978820">+38 (073) 797-88-20</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Banner section -->
+      <section class="banner">
+        <div class="wrapper banner-wrapper">
+          <div class="banner-info">
+            <div class="banner-info-group">
+              <div class="banner-info-item">14 днів</div>
+              <div class="banner-info-item">Марс</div>
+            </div>
+            <div class="banner-text">
+              <h1 class="banner-title">Space Explorers: Марсіанські хроніки</h1>
+              <p class="banner-description">
+                Від теорії до практики: станьте частиною команди, яка колонізує
+                Марс!
+              </p>
+            </div>
+            <button type="button" class="banner-button">
+              <span>Забронювати місце в шатлі</span>
+            </button>
+          </div>
+          <div class="banner-images">
+            <img src="./assets/images/union.png" alt="фон" />
+            <div class="banner-image-astronaut">
+              <img src="./assets/images/banner-img.png" alt="космонавт" />
+            </div>
+            <div class="banner-categories">
+              <div class="banner-categories-item">🚀 Ракетобудування</div>
+              <div class="banner-categories-item">
+                🛰️ Супутникові технології
+              </div>
+              <div class="banner-categories-item">🧪 Марсіанська біологія</div>
+              <div class="banner-categories-item">🌌 Астрономія</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section of advantages -->
+      <section class="wrapper cards-block-wrapper">
+        <div class="card-item card-item-accent">
+          <span class="card-text">15% знижка</span>
+          <p>при бронюванні до 7 червня або на два тижні одночасно.</p>
+        </div>
+        <div class="card-item">
+          <div class="icon-block">
+            <svg class="icon">
+              <use href="./assets/svg/symbol-defs.svg#arrow-down-right"></use>
+            </svg>
+          </div>
+          <p>Безпечний модуль у кратері на Марсі</p>
+        </div>
+        <div class="card-item">
+          <div class="icon-block">
+            <svg class="icon">
+              <use href="./assets/svg/symbol-defs.svg#arrow-down-right"></use>
+            </svg>
+          </div>
+          <p>Тематичні зміни адаптовані до інтересів кожної дитини.</p>
+        </div>
+        <div class="card-item">
+          <div class="icon-block">
+            <svg class="icon">
+              <use href="./assets/svg/symbol-defs.svg#arrow-down-right"></use>
+            </svg>
+          </div>
+          <p>Зручні каюти та збалансоване харчування.</p>
+        </div>
+      </section>
+
+      <!-- Section with description block -->
+      <section class="wrapper about-wrapper">
+        <div class="about-description">
+          <h2 class="about-title">
+            Табір, що відкриває космічні горизонти для кожної дитини
+          </h2>
+          <p class="about-text">
+            За 14 днів у Space Explorers ваша дитина отримає унікальний досвід:
+            від конструювання ракет до вивчення марсіанського ґрунту. Ми
+            поєднали науку, технології, інженерію та мистецтво, щоб навчання
+            було захопливою космічною одіссеєю.
+          </p>
+        </div>
+        <img src="./assets/images/about-img.png" alt="космонавт" />
+      </section>
+
+      <!-- Section with program -->
+      <section class="program">
+        <div class="wrapper program-wrapper">
+          <h2 class="program-title">Навчальна програма</h2>
+          <div class="program-block">
+            <div class="module-block">
+              <div class="module">
+                <div class="module-header">
+                  <h5 class="module-title">Модуль 1</h5>
+                  <span class="module-count">4 лекції</span>
+                </div>
+
+                <ul class="module-list">
+                  <li class="module-item">
+                    Основи ракетобудування: від креслень до перших запусків.
+                  </li>
+                  <li class="module-item">
+                    Матеріалознавство: вибір матеріалів для екстремальних умов.
+                  </li>
+                  <li class="module-item">
+                    Оптика та телескопія: спостереження за далекими світами.
+                  </li>
+                  <li class="module-item">
+                    Космічна акустика: передавання звуку у вакуумі.
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <div class="module">
+                  <div class="module-header">
+                    <h5 class="module-title">Модуль 2</h5>
+                    <span class="module-count">4 лекції</span>
+                  </div>
+
+                  <ul class="module-list">
+                    <li class="module-item">
+                      Виживання у космосі: психологічна та фізична підготовка.
+                    </li>
+                    <li class="module-item">
+                      Створення карт зоряного неба: навігація у відкритому
+                      космосі.
+                    </li>
+                    <li class="module-item">
+                      Робототехніка: конструювання марсоходів.
+                    </li>
+                    <li class="module-item">
+                      Експерименти з вирощування рослин у марсіанському ґрунті.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div>
+                <div class="module">
+                  <div class="module-header">
+                    <h5 class="module-title">Модуль 3</h5>
+                    <span class="module-count">4 лекції</span>
+                  </div>
+
+                  <ul class="module-list">
+                    <li class="module-item">
+                      Створення 3D-моделей марсіанських баз.
+                    </li>
+                    <li class="module-item">
+                      Віртуальна реальність: прогулянка поверхнею Марса.
+                    </li>
+                    <li class="module-item">
+                      Створення відеоігор: програмування місій на Марс.
+                    </li>
+                    <li class="module-item">
+                      Космічна журналістика: ведення блогу з орбіти Марса.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="program-cards">
+              <div class="program-card-item card-lecture">
+                <img
+                  src="./assets/svg/bookmark.svg"
+                  alt="іконка записника"
+                  class="card-svg"
+                />
+                <div class="card-info">
+                  <span class="card-number">12</span>
+                  <span class="card-number-text">Лекцій</span>
+                </div>
+              </div>
+              <div class="program-card-item card-days">
+                <img
+                  src="./assets/svg/calendar.svg"
+                  alt="іконка календаря"
+                  class="card-svg"
+                />
+                <div class="card-info">
+                  <span class="card-number">10</span>
+                  <span class="card-number-text">Днів</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section of price -->
+      <section class="price" id="price">
+        <div class="wrapper price-wrapper">
+          <h2 class="price-title">Варіанти та ціни</h2>
+          <div class="price-blocks">
+            <div class="price-details">
+              <h4 class="price-details-title">Space Explorers: Mars Academy</h4>
+              <div class="price-details-info">
+                <div class="price-details-item">
+                  <span class="item-subtitle">Для дітей:</span>
+                  <span>7-14 років</span>
+                </div>
+                <div class="price-details-item">
+                  <span class="item-subtitle">Період:</span><span>10 днів</span>
+                </div>
+                <div class="price-details-item">
+                  <span class="item-subtitle">Дати польотів:</span
+                  ><span>10.06 - 20.06.2026 | 10.07 - 20.07.2026</span>
+                </div>
+                <div class="price-course">
+                  <span class="price-course-title">Вартість курсу:</span>
+                  <div class="all-price">
+                    <span class="old-price">6 600 грн</span>
+                    <div>
+                      <span class="new-price">6 600</span>
+                      <span class="new-price-currency">грн</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="price-button">
+                <span>Забронювати місце</span>
+              </button>
+            </div>
+
+            <div class="contact-form-block">
+              <h4 class="contact-form-title">Консультація експерта</h4>
+              <div class="contact-form-subtitle">
+                Залиште заявку, і ми відповімо на всі питання
+              </div>
+              <form class="form" action="#" method="post">
+                <div>
+                  <label for="name" class="visually-hidden">Ваше ім'я</label>
+                  <input
+                    class="form-field"
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Ваше ім'я"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="phone" class="visually-hidden"
+                    >+38 ( __ ) ___ - __ - __</label
+                  >
+                  <input
+                    class="form-field"
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+38 ( __ ) ___ - __ - __"
+                    autocomplete="phone"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label for="email" class="visually-hidden"
+                    >Електронна пошта</label
+                  >
+                  <input
+                    class="form-field"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Електронна пошта"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <button type="submit" class="submit-button">
+                  <span>Відправити</span>
+                </button>
+              </form>
+              <div class="form-consent">
+                Натискаючи кнопку, ви приймаєте умови конфіденційності
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section gallery -->
+      <section class="wrapper gallery-wrapper" id="gallery">
+        <h2 class="gallery-title">Де проходить табір</h2>
+        <div class="gallery-images">
+          <div class="gallery-image-item">
+            <img
+              src="./assets/images/image-1.png"
+              alt="краєвид"
+              class="gallery-img image-robot"
+            />
+          </div>
+          <div class="gallery-image-item">
+            <img
+              src="./assets/images/image-2.png"
+              alt="краєвид"
+              class="gallery-img"
+            />
+          </div>
+          <div class="gallery-image-item">
+            <img
+              src="./assets/images/image-3.png"
+              alt="краєвид"
+              class="gallery-img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Section questions / answers -->
+      <section class="wrapper faq-section-wrapper">
+        <h2 class="faq-title">Поширені запитання</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Як зв'язатися з дитиною терміново?</span>
+              <div class="faq-icon-block">
+                <svg class="icon faq-icon">
+                  <use href="./assets/svg/symbol-defs.svg#plus"></use>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p class="faq-answer-content">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odio
+                adipisci iusto enim, explicabo quasi laboriosam odit maiores
+                perspiciatis amet, laborum at et placeat deleniti sunt, non
+                reiciendis perferendis eveniet voluptas.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Чи працює табір без електроенергії?</span>
+              <div class="faq-icon-block">
+                <svg class="icon faq-icon">
+                  <use href="./assets/svg/symbol-defs.svg#plus"></use>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p class="faq-answer-content">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta
+                velit sunt quod numquam enim cumque voluptates porro odio est,
+                aliquid repudiandae in, veniam molestiae sequi? Suscipit tempore
+                exercitationem rerum maiores
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span
+                >Як організовано харчування та чи враховуються дієтичні
+                потреби?</span
+              >
+              <div class="faq-icon-block">
+                <svg class="icon faq-icon">
+                  <use href="./assets/svg/symbol-defs.svg#plus"></use>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p class="faq-answer-content">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta
+                velit sunt quod numquam enim cumque voluptates porro odio est,
+                aliquid repudiandae in, veniam molestiae sequi? Suscipit tempore
+                exercitationem rerum maiores
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Чи є кондиціонери в спекотні дні?</span>
+              <div class="faq-icon-block">
+                <svg class="icon faq-icon">
+                  <use href="./assets/svg/symbol-defs.svg#plus"></use>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p class="faq-answer-content">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta
+                velit sunt quod numquam enim cumque voluptates porro odio est,
+                aliquid repudiandae in, veniam molestiae sequi? Suscipit tempore
+                exercitationem rerum maiores
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Хто відповідає за безпеку дітей?</span>
+              <div class="faq-icon-block">
+                <svg class="icon faq-icon">
+                  <use href="./assets/svg/symbol-defs.svg#plus"></use>
+                </svg>
+              </div>
+            </button>
+            <div class="faq-answer">
+              <p class="faq-answer-content">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta
+                velit sunt quod numquam enim cumque voluptates porro odio est,
+                aliquid repudiandae in, veniam molestiae sequi? Suscipit tempore
+                exercitationem rerum maiores
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="wrapper footer-wrapper">
+          <div class="logo-block">
+            <img
+              src="./assets/images/logo.png"
+              alt="логотип"
+              class="footer-logo"
+            />
+            <p>Освітній холдинг ITSTEP - освіта, яка надає нові можливості</p>
+            <div class="footer-icons">
+              <a
+                class="footer-icon-item"
+                href="https://www.instagram.com/"
+                target="_blank"
+              >
+                <svg class="icon contacts-icons">
+                  <use href="./assets/svg/symbol-defs.svg#instagram"></use>
+                </svg>
+              </a>
+              <a
+                class="footer-icon-item"
+                href="https://www.facebook.com/?locale=uk_UA"
+                target="_blank"
+              >
+                <svg class="icon contacts-icons">
+                  <use href="./assets/svg/symbol-defs.svg#facebook"></use>
+                </svg>
+              </a>
+              <a
+                class="footer-icon-item"
+                href="https://www.linkedin.com/home"
+                target="_blank"
+              >
+                <svg class="icon contacts-icons">
+                  <use href="./assets/svg/symbol-defs.svg#linked-in"></use>
+                </svg>
+              </a>
+              <a
+                class="footer-icon-item"
+                href="https://www.youtube.com/"
+                target="_blank"
+              >
+                <svg class="icon contacts-icons">
+                  <use href="./assets/svg/symbol-defs.svg#youtube"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-content">
+            <nav class="footer-nav">
+              <!-- column -->
+              <div class="footer-column">
+                <div class="footer-column-head">
+                  <h4>Всі напрямки</h4>
+                </div>
+
+                <div class="footer-links two-columns">
+                  <ul class="footer-list">
+                    <li>
+                      <a href="#" class="footer-link">Професійна освіта</a>
+                    </li>
+                    <li>
+                      <a href="#" class="footer-link">Курси для дорослих</a>
+                    </li>
+                    <li><a href="#" class="footer-link">Курси для дітей</a></li>
+                    <li><a href="#" class="footer-link">Клуби</a></li>
+                    <li><a href="#" class="footer-link">Табори</a></li>
+                  </ul>
+
+                  <ul class="footer-list">
+                    <li><a href="#" class="footer-link">Університет</a></li>
+                    <li><a href="#" class="footer-link">Коледж</a></li>
+                    <li><a href="#" class="footer-link">Школа</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- column -->
+              <div class="footer-column">
+                <div class="footer-column-head">
+                  <h4>Про Академію</h4>
+                </div>
+
+                <div class="footer-links two-columns">
+                  <ul class="footer-list">
+                    <li><a href="#" class="footer-link">Про Академію</a></li>
+                    <li><a href="#" class="footer-link">Історія успіху</a></li>
+                    <li><a href="#" class="footer-link">Вакансії</a></li>
+                    <li><a href="#" class="footer-link">Відгуки</a></li>
+                  </ul>
+
+                  <ul class="footer-list">
+                    <li>
+                      <a href="#" class="footer-link">
+                        Презентація таборів від Step Travel
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+
+            <!-- contacts -->
+            <div class="footer-contacts">
+              <div class="footer-column-head">
+                <h4>Контакти</h4>
+              </div>
+
+              <address class="footer-address">
+                <div class="has-dropdown">
+                  <button
+                    class="navigation-link navigation-link-btn footer-navigation-link"
+                    aria-expanded="false"
+                  >
+                    вул. Жилянська, 128/28
+                    <svg class="icon icon-button">
+                      <use href="./assets/svg/symbol-defs.svg#arrow-down"></use>
+                    </svg>
+                  </button>
+
+                  <ul class="dropdown footer-dropdown" hidden>
+                    <li><a href="#">Адреса 1</a></li>
+                    <li><a href="#">Адреса 2</a></li>
+                    <li><a href="#">Адреса 3</a></li>
+                  </ul>
+                </div>
+
+                <div class="footer-phones">
+                  <a href="tel:+380445372260" class="footer-link">
+                    +38 (044) 537-22-60
+                  </a>
+
+                  <a href="tel:+380737978820" class="footer-link">
+                    +38 (073) 797-88-20
+                  </a>
+
+                  <a href="tel:+380445372260" class="footer-link">
+                    +38 (044) 537-22-60
+                  </a>
+
+                  <a href="tel:+380737978820" class="footer-link">
+                    +38 (073) 797-88-20
+                  </a>
+                </div>
+              </address>
+
+              <button class="footer-button">Замовити дзвінок</button>
+
+              <div class="footer-messengers">
+                <span class="footer-messengers-text"
+                  >Або напишіть у месенджер</span
+                >
+
+                <div class="contacts-networks-block">
+                  <a
+                    href="https://web.telegram.org/a/"
+                    class="contacts-network-item"
+                    target="_blank"
+                  >
+                    <svg class="icon contacts-icons icon-telegram">
+                      <use href="./assets/svg/symbol-defs.svg#telegram"></use>
+                    </svg>
+                  </a>
+
+                  <a
+                    href="https://www.viber.com/ua/download/"
+                    class="contacts-network-item icon-viber"
+                    target="_blank"
+                  >
+                    <svg class="icon contacts-icons">
+                      <use href="./assets/svg/symbol-defs.svg#viber"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          © 1999-2025 Компьютерная Академия ШАГ
+        </div>
+      </footer>
+    </div>
+
+    <!-- * Script -->
+    <script src="./index.js" type="module"></script>
+  </body>
+</html>
